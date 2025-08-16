@@ -1,0 +1,54 @@
+{
+  "users": [
+    {
+      "id": "user1",
+      "name": "John",
+      "description": "My first user"
+    },
+    {
+      "id": "user2",
+      "name": "Jane",
+      "description": "My second user"
+    },
+    {
+      "id": "user3",
+      "name": "Mike",
+      "description": "My third user"
+    },
+    {
+      "id": "user4",
+      "name": "Anna",
+      "description": "My fourth user"
+    },
+    {
+      "id": "user5",
+      "name": "Tom",
+      "description": "My fifth user"
+    },
+    {
+      "id": "user6",
+      "name": "Emily",
+      "description": "My sixth user"
+    },
+    {
+      "id": "user7",
+      "name": "Chris",
+      "description": "My seventh user"
+    },
+    {
+      "id": "user8",
+      "name": "Sara",
+      "description": "My eighth user"
+    },
+    {
+      "id": "user9",
+      "name": "David",
+      "description": "My ninth user"
+    },
+    {
+      "id": "user10",
+      "name": "Laura",
+      "description": "My tenth user"
+    }
+  ]
+}
